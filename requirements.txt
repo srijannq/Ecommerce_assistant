@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-community
+langchain-google-genai
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+streamlit
+python-dotenv
+pydantic
+requests

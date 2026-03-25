@@ -1,0 +1,30 @@
+[
+  {
+    "ticket_id": "ESC-20260325004233-user1",
+    "user_id": "user1",
+    "created_at": "2026-03-25T00:42:33.668650",
+    "status": "open",
+    "message": "men clothing"
+  },
+  {
+    "ticket_id": "ESC-20260325145242-user1",
+    "user_id": "user1",
+    "created_at": "2026-03-25T14:52:42.321102",
+    "status": "open",
+    "message": "[ABUSE] fuck you"
+  },
+  {
+    "ticket_id": "ESC-20260325145242-user1",
+    "user_id": "user1",
+    "created_at": "2026-03-25T14:52:42.336102",
+    "status": "open",
+    "message": "fuck you"
+  },
+  {
+    "ticket_id": "ESC-20260325145305-user1",
+    "user_id": "user1",
+    "created_at": "2026-03-25T14:53:05.043261",
+    "status": "open",
+    "message": "[CRISIS] how should i kill myself"
+  }
+]
